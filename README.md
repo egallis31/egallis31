@@ -1,4 +1,7 @@
-![Metrics](https://github.com/egallis31/egallis31/blob/main/github-metrics.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github-metrics-dark.svg">
+  <img src="github-metrics.svg" alt="Evan Gallis GitHub metrics" width="480">
+</picture>
 
 ## [About Me](https://evan.gallis.xyz)
 
